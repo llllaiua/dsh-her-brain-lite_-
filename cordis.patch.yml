@@ -1,0 +1,17 @@
+- insert:
+    - id: her-brain-lite
+      name: dsh-her-brain-lite
+      config:
+        # 下面三项必须按你的机器改：
+        db: 'D:/her-data/memory.db'
+        ownerQQ: '1000000000'
+        token: 'change-me-to-a-random-string'
+        # 下面按需：
+        port: 8795
+        instance: 'default'
+        adopt:
+          mode: latest      # latest = 自动认领最后打开她的窗口；pinned = 只认 coreSessionId
+        judge:
+          enabled: false    # 没有本机 1.5B 就保持 false
+        toolPolicy:
+          enabled: true

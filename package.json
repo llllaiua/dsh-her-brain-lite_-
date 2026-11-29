@@ -1,0 +1,24 @@
+{
+  "name": "dsh-her-brain-lite",
+  "version": "0.3.0",
+  "description": "对话决策：决定一条消息要不要叫醒她、叫醒时给她看什么、她说完的话怎么发出去。不生成文字，只做调度。",
+  "license": "MIT",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "agent",
+    "scheduler",
+    "companion"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

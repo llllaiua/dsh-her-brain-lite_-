@@ -1,0 +1,97 @@
+{
+  "_comment": "群注意力：不是每条群消息都叫醒她。兴趣词是她自己 2026-11-06 14:03 报的，别替她改；私聊永远叫醒。",
+  "ownerMood": {
+    "enabled": true,
+    "threshold": 0.5,
+    "decayHours": 6,
+    "hintCooldownMs": 7200000
+  },
+  "inbound": {
+    "enabled": true,
+    "wakeScore": 3,
+    "broadWeight": 1,
+    "interestCooldownMs": 300000,
+    "speakCooldownMs": 60000,
+    "engagedMs": 600000,
+    "selfNames": [
+      "助手"
+    ],
+    "quietHours": [
+      0,
+      8
+    ],
+    "interests": [
+      "海",
+      "鲸鱼",
+      "雨",
+      "梦",
+      "吃的",
+      "吃",
+      "动画",
+      "画画",
+      "AI",
+      "音乐",
+      "深夜",
+      "发呆"
+    ],
+    "broadInterests": [],
+    "challenge": {
+      "enabled": true,
+      "threshold": 0.55,
+      "topics": [
+        "吹牛",
+        "最强",
+        "第一",
+        "装",
+        "牛逼",
+        "必赢",
+        "无敌",
+        "看不起人",
+        "嘴硬"
+      ]
+    },
+    "driftIdleMinutes": 120,
+    "selfDriftIdleMinutes": 180
+  },
+  "semantic": {
+    "enabled": true,
+    "url": "http://127.0.0.1:8791",
+    "timeoutMs": 400,
+    "threshold": 0.55
+  },
+  "coreSessionId": "session-6412848e-b91d-4881-878a-63b791ad345d",
+  "adopt": {
+    "mode": "pinned"
+  },
+  "typo": {
+    "enabled": true,
+    "start": 0.65,
+    "maxRate": 0.4,
+    "maxEdits": 2
+  },
+  "segmentation": "smart",
+  "reminders": {
+    "enabled": true,
+    "everyMs": 30000,
+    "snoozeMinutes": 10,
+    "snoozeMax": 1
+  },
+  "daydreamWake": {
+    "_comment": "2026-11-12 起取代 daydreamWakeScore（那个键从来没被读到过）。叫醒值 = base + depthGain × 深度，深度 = 已过时间/预计时间。被打断的后果见 lib/index.js 顶部 DD_WAKE_DEFAULTS，要改口吻就在那里改。",
+    "stare": {
+      "base": 1.2,
+      "depthGain": 0.8
+    },
+    "fantasy": {
+      "base": 2.0,
+      "depthGain": 0.8
+    }
+  },
+  "sanitize": {
+    "enabled": true
+  },
+  "imageWake": {
+    "enabled": true,
+    "cooldownMs": 300000
+  }
+}
